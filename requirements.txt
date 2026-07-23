@@ -1,0 +1,20 @@
+pandas
+numpy
+matplotlib.pyplot
+seaborn
+string
+re
+nltk 
+nltk.corpus(stopwords)
+nltk.tokenize(word_tokenize) 
+tqdm
+sklearn(model_selection, metrics, preprocessing, model_selection, metrics)
+sklearn.model_selection(rain_test_split)
+keras.models(Sequential)
+keras.initializers(Constant)
+tensorflow.keras.models(Model)
+tensorflow.keras.preprocessing.text(Tokenizer)
+tensorflow.keras.preprocessing.sequence(pad_sequences)
+tensorflow.keras.layers(Embedding, LSTM, Dense, Dropout, SpatialDropout1D, Conv1D)
+tensorflow.keras.optimizers(Adam)
+
